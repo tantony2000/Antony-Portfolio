@@ -1,0 +1,36 @@
+{
+  "name": "antony-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "build:static": "node scripts/build.mjs --static",
+    "start": "next start",
+    "check": "tsc --noEmit",
+    "social": "node scripts/social.mjs",
+    "test": "node --test --experimental-strip-types tests/*.test.mts"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.0",
+    "geist": "^1.4.2",
+    "lucide-react": "^0.577.0",
+    "next": "16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "sharp": "^0.34.3",
+    "simple-icons": "^16.0.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.9.0"
+  }
+}
