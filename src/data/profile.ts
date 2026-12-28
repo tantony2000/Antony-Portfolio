@@ -6,6 +6,7 @@ export const profile = {
   github: "https://github.com/antony462000",
   linkedin: "https://www.linkedin.com/in/tony018/",
   resume: "/resume/Antony-Cyriac-Thekkedath.pdf",
+  phone:"+353 894820016",
   intro:
     "I’m a Software Engineer and Human-Centred AI graduate passionate about building scalable applications, intelligent systems and responsible AI solutions that solve meaningful real-world challenges.",
 };

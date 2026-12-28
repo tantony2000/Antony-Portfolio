@@ -1,8 +1,6 @@
-import { Github, Linkedin, Mail, MapPin } from "lucide-react";
 import { profile } from "@/data/profile";
-import { canDeliver } from "@/lib/site";
+import { Github, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import { Reveal } from "./Motion";
-import { ContactForm } from "./ContactForm";
 
 export function Contact() {
   return (
@@ -11,13 +9,17 @@ export function Contact() {
         <span className="kicker">
           <b>06</b>Contact
         </span>
-        <h2 id="contact-title">
+        {/* <h2 id="contact-title">
           Let’s build something meaningful<span>.</span>
-        </h2>
+        </h2> */}
         <div className="contact-links">
           <a href={"mailto:" + profile.email}>
             <Mail />
             {profile.email}
+          </a>
+          <a href={profile.phone} target="_blank" rel="noreferrer">
+            <Phone />
+            {profile.phone}
           </a>
           <a href={profile.linkedin} target="_blank" rel="noreferrer">
             <Linkedin />
@@ -33,7 +35,10 @@ export function Contact() {
           </span>
         </div>
       </Reveal>
-      <ContactForm direct={canDeliver} />
+      <h2 id="contact-title">
+        Let’s build something meaningful<span>.</span>
+      </h2>
+      {/* <ContactForm direct={canDeliver} /> */}
     </section>
   );
 }
